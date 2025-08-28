@@ -1,0 +1,18 @@
+{
+  "name": "simple-signup-service-rabbitmq",
+  "description": "A Node.js RabbitMQ example with a User Service and Notification Worker.",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start:user-service": "node users/server.js",
+    "start:notification-worker": "node notifications/worker.js"
+  },
+  "keywords": [],
+  "author": "Edidiong Ndaobong",
+  "license": "ISC",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0"
+  }
+}
