@@ -18,7 +18,7 @@ async function sendWelcomeEmail(email, name) {
         console.log(`--> ❌ Failed to send email to ${email}`);
         reject(new Error("Email service temporarily unavailable"));
       } else {
-        console.log(`--> ✅ Email sent successfully to ${email}.`);
+        console.log(`--> ✅ Email sent successfully to ${name} via ${email}.`);
         resolve();
       }
     }, 2000)
