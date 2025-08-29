@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start:user-service": "node users/server.js",
-    "start:notification-worker": "node notifications/worker.js"
+    "start:user-service": "nodemon users/server.js",
+    "start:notification-worker": "nodemon notifications/worker.js"
   },
   "keywords": [],
   "author": "Edidiong Ndaobong",
@@ -13,6 +13,7 @@
   "dependencies": {
     "amqplib": "^0.10.9",
     "dotenv": "^17.2.1",
-    "express": "^5.1.0"
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
   }
 }
